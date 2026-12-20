@@ -1,0 +1,6 @@
+mode,decode_tps_4k,decode_tps_8k,prefill_tps_4k,prefill_tps_8k
+single_gpu,16.40,16.55,400.3,667.7
+helper,17.65,17.70,392.0,653.8
+layer_split,20.65,20.55,433.8,691.6
+tp2,22.90,23.15,508.1,716.3
+llama.cpp_b13358_2gpu,14.57,14.75,132.2,135.1

@@ -1,0 +1,17 @@
+{
+  "exe": "<maya>/build/maya-ds4",
+  "cwd": "<maya>",
+  "gpu": [0, 1],
+  "env": {
+    "MAYA_DS4_TP_GGUF_UNEVEN": "1",
+    "MAYA_DS4_ARENA_THP": "1",
+    "MAYA_DS4_CPU_LANE": "smt",
+    "MAYA_DS4_READ_SHARE": "50",
+    "MAYA_DS4_SLOT_KEEP": "1",
+    "MAYA_DS4_SLOT_GB": "4",
+    "MAYA_DS4_SLOT_DIR": "<a directory with free space>/slots"
+  },
+  "args": ["--pack", "<Maya-XS pack>", "--max-context", "262144", "--parallel", "2",
+           "--tp", "2", "--ssd-cache", "auto", "--dspark", "on", "--vision", "off",
+           "--expert-profile", "<maya>/data/expert-profile-ds4.bin", "--profile-readonly"]
+}

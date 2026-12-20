@@ -1,0 +1,7 @@
+quant,gpus,mode,decode_tps_4k,decode_tps_8k,prefill_tps_4k,prefill_tps_8k,jamcqa_acc
+IQ2_XXS,1,single,14.25,14.65,361.6,586.2,0.6864
+IQ2_XXS,2,tp2,20.30,20.55,470.6,662.7,0.6864
+IQ1_M,1,single,16.40,16.55,400.3,667.7,0.6812
+IQ1_M,2,tp2,23.25,23.35,509.3,716.6,0.6812
+Maya-XS,1,single,15.15,15.05,406.2,689.2,0.6856
+Maya-XS,2,tp2+maya_dspark,22.95,23.80,503.5,693.7,0.6856

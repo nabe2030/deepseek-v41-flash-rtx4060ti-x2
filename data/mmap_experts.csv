@@ -1,0 +1,6 @@
+config,quant,decode_tps_4k,decode_tps_8k
+atomicchat_equivalent_mmap_on,IQ2_XXS,8.65,8.45
+maya_mmap_on,IQ2_XXS,8.40,8.90
+maya_mmap_auto_default,IQ2_XXS,13.35,12.95
+atomicchat_equivalent_mmap_on,IQ1_M,10.05,10.65
+maya_mmap_auto_default,IQ1_M,14.95,14.65

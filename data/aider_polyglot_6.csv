@@ -1,0 +1,6 @@
+config,thinking,refusal_direction,temperature,pass_at_2,total_minutes,longest_exercise_minutes
+deepseek_1017_strata_iq2xs,off,n/a,0,3/6,27.4,7.3
+maya_xs_1214,on (budget 8192),on,0,4/6,65.3,16.4
+maya_xs_1214,off,on,0,4/6,43.6,24.7
+maya_xs_1214,off,off,0,3/6,42.0,26.3
+maya_xs_1214,off,off,1.0 (top_p 0.95),4/6,45.4,20.6
